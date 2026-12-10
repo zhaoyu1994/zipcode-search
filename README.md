@@ -11,7 +11,7 @@
 ### 1. リポジトリをクローン
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/zhaoyu1994/zipcode-search.git
 cd zipcode-search
 ```
 
