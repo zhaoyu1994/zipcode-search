@@ -1,0 +1,49 @@
+@use '../../styles/variables' as *;
+
+.search-result {
+    width: 100%;
+    max-width: 640px;
+    margin-top: $spacing-xl;
+
+    &__title {
+        margin-bottom: $spacing-md;
+        color: $color-text;
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: $spacing-md;
+    }
+
+    &__item {
+        padding: $spacing-lg;
+        background-color: $color-surface;
+        border: 1px solid $color-border;
+        border-radius: $radius-md;
+        box-shadow: $shadow-card;
+    }
+
+    &__zipcode {
+        margin-bottom: $spacing-sm;
+        color: $color-primary;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    &__address {
+        color: $color-text;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 1.7;
+    }
+
+    &__kana {
+        margin-top: $spacing-sm;
+        color: $color-text-secondary;
+        font-size: 12px;
+        line-height: 1.6;
+    }
+}

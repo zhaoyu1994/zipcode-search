@@ -1,0 +1,120 @@
+@use '../../styles/variables' as *;
+
+.history-carousel {
+    width: 100%;
+    max-width: 960px;
+    margin-top: $spacing-2xl;
+
+    &__header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: $spacing-md;
+        margin-bottom: $spacing-md;
+    }
+
+    &__title {
+        color: $color-text;
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    &__navigation {
+        display: flex;
+        align-items: center;
+        gap: $spacing-sm;
+        flex-shrink: 0;
+    }
+
+    &__button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        padding: 0;
+        color: $color-primary;
+        font-size: 20px;
+        line-height: 1;
+        background-color: $color-surface;
+        border: 1px solid $color-border;
+        border-radius: $radius-sm;
+        cursor: pointer;
+        transition:
+            background-color 0.2s ease,
+            border-color 0.2s ease;
+
+        &:hover:not(:disabled) {
+            background-color: $color-primary-light;
+            border-color: $color-primary;
+        }
+
+        &:disabled {
+            color: $color-text-secondary;
+            background-color: $color-surface;
+            opacity: 0.4;
+            cursor: not-allowed;
+        }
+    }
+
+    &__list {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: $spacing-md;
+        cursor: grab;
+        user-select: none;
+        touch-action: pan-y;
+
+        &:active {
+            cursor: grabbing;
+        }
+    }
+
+    &__pagination {
+        display: flex;
+        justify-content: center;
+        gap: $spacing-sm;
+        margin-top: $spacing-lg;
+    }
+
+    &__indicator {
+        width: 8px;
+        height: 8px;
+        padding: 0;
+        background-color: $color-border;
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+
+        &.is-active {
+            width: 20px;
+            background-color: $color-primary;
+            border-radius: 10px;
+        }
+    }
+
+    &__clear {
+        padding: 6px 10px;
+        color: $color-text-secondary;
+        font-size: 12px;
+        background-color: $color-surface;
+        border: 1px solid $color-border;
+        border-radius: $radius-sm;
+        cursor: pointer;
+        transition: all 0.2s ease;
+
+        &:hover {
+            color: $color-error;
+            background-color: #fff5f5;
+            border-color: $color-error;
+        }
+    }
+}
+
+@media (max-width: $breakpoint-mobile) {
+    .history-carousel {
+        &__list {
+            grid-template-columns: 1fr;
+        }
+    }
+}

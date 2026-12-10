@@ -1,0 +1,59 @@
+@use '../../styles/variables' as *;
+
+.history-card {
+    min-width: 0;
+    height: 100%;
+    padding: $spacing-lg;
+    background-color: $color-surface;
+    border: 1px solid $color-border;
+    border-radius: $radius-md;
+    box-shadow: $shadow-card;
+
+    &__header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: $spacing-sm;
+        margin-bottom: $spacing-md;
+    }
+
+    &__zipcode {
+        color: $color-primary;
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+    &__date {
+        color: $color-text-secondary;
+        font-size: 11px;
+    }
+
+    &__addresses {
+        display: flex;
+        flex-direction: column;
+        gap: $spacing-sm;
+    }
+
+    &__address {
+        color: $color-text;
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+    }
+
+    &__delete {
+        padding: 4px 8px;
+        color: $color-text-secondary;
+        font-size: 12px;
+        background: transparent;
+        border: 1px solid $color-border;
+        border-radius: $radius-sm;
+        cursor: pointer;
+
+        &:hover {
+            color: $color-error;
+            border-color: $color-error;
+        }
+    }
+}

@@ -1,0 +1,80 @@
+@use './variables' as *;
+@use './reset';
+
+body {
+    font-family: $font-family-base;
+    color: $color-text;
+    background-color: $color-background;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+.app {
+    width: 100%;
+    max-width: $container-max-width;
+    margin: 0 auto;
+    padding: $spacing-md $spacing-md;
+
+    &__intro {
+        margin-bottom: $spacing-md;
+    }
+
+    &__title {
+        margin-bottom: $spacing-sm;
+        font-size: 28px;
+        font-weight: 700;
+        line-height: 1.5;
+    }
+
+    &__description {
+        color: $color-text-secondary;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    &__loading {
+        display: flex;
+        align-items: center;
+        gap: $spacing-sm;
+        margin-top: $spacing-lg;
+        color: $color-text-secondary;
+        font-size: 14px;
+    }
+
+    &__loading-indicator {
+        width: 16px;
+        height: 16px;
+        border: 2px solid $color-border;
+        border-top-color: $color-primary;
+        border-radius: 50%;
+        animation: loading-spin 0.8s linear infinite;
+    }
+
+    &__error {
+        margin-top: $spacing-lg;
+        padding: $spacing-md;
+        color: $color-error;
+        background-color: #fff5f5;
+        border: 1px solid #f3d4d4;
+        border-radius: $radius-md;
+        font-size: 14px;
+
+        p {
+            margin-top: $spacing-xs;
+            line-height: 1.6;
+        }
+    }
+
+    &__error-title {
+        font-weight: 600;
+    }
+
+    @keyframes loading-spin {
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+}

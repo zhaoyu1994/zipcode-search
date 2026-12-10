@@ -1,0 +1,71 @@
+// ========================================
+// 1. Colors
+// ========================================
+
+// Brand
+$color-primary: #253f70;
+$color-primary-hover: #1b315a;
+$color-primary-light: #edf2f9;
+
+// Text
+$color-text: #202b3c;
+$color-text-secondary: #687386;
+
+// Background
+$color-background: #f7f8fa;
+$color-surface: #ffffff;
+
+// Status
+$color-error: #dc4545;
+$color-success: #29966b;
+
+// Border
+$color-border: #e2e6ec;
+
+
+// ========================================
+// 2. Typography
+// ========================================
+
+$font-family-base: -apple-system,
+    BlinkMacSystemFont,
+    'Noto Sans JP',
+    'Yu Gothic',
+    Meiryo,
+    sans-serif;
+
+
+// ========================================
+// 3. Spacing
+// ========================================
+
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-2xl: 48px;
+
+
+// ========================================
+// 4. Border Radius
+// ========================================
+
+$radius-sm: 6px;
+$radius-md: 10px;
+$radius-lg: 14px;
+
+
+// ========================================
+// 5. Layout
+// ========================================
+
+$container-max-width: 960px;
+$breakpoint-mobile: 768px;
+
+
+// ========================================
+// 6. Shadow
+// ========================================
+
+$shadow-card: 0 2px 12px rgba(31, 45, 70, 0.05);
